@@ -1,0 +1,11 @@
+# Ignore the massive Kaggle dataset
+creditcard.csv
+
+# Ignore Python cache and temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore local virtual environments (if any)
+venv/
+.env
